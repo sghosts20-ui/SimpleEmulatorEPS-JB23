@@ -6,7 +6,5 @@
 *.lst
 *.map
 *.o
-*.hex
-build/
 .DS_Store
 Thumbs.db
