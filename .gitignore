@@ -1,0 +1,12 @@
+.pio/
+.vscode/
+*.elf
+*.eep
+*.lss
+*.lst
+*.map
+*.o
+*.hex
+build/
+.DS_Store
+Thumbs.db
